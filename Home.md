@@ -77,6 +77,8 @@
 
 7. Puedes agregar un banner al footer, debajo de los `<DIV>` que ya tienes colocado. Para eso, deberas de colocar una imagen. Tu archivo final debe de parecerse a esta manera.
 
+![Final Footer](https://github.com/dochavez/devcircle2020/blob/main/Final_Footer.jpg)
+
 
 
 
