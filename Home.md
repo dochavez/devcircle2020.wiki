@@ -48,23 +48,23 @@
 
 **`<div>
             <h5>Enlaces de Interes</h5>
-            <a href="https://es.wfp.org/" target="_blank">
+            <a href="AGREGA AQUI TU ENLACE" target="_blank">
               Programa Mundial de Alimentos de las Naciones Unidas (WFP)
             </a>
-            <a href="https://www.unaids.org/es/aboutunaids/unaidscosponsors/wfp" target="_blank">
+            <a href="AGREGA AQUI TU ENLACE" target="_blank">
                 Programa Mundial de Alimentos (PMA)
             </a>
-            <a href="https://www.ifad.org/es/" target="_blank">
+            <a href="AGREGA AQUI TU ENLACE"_blank">
                Fondo Internacional de Desarrollo Agrícola (FIDA)
             </a>
-                 /*AGREGAR MAS ENLACES SI LO DESEAS*/
+                 
           </div>`**
   
 **`<div>
             <h5>Informes de Alimentos</h5>
-            <a href="http://www.fao.org/worldfoodsituation/csdb/es/" target="_blank">FAO</a>
-            <a href="https://population.un.org/wpp/Publications/Files/WPP2019_PressRelease_ES.pdf" target="_blank">Naciones Unidas</a>
-            /*AGREGAR MAS ENLACES SI LO DESEAS*/
+            <a href="AGREGA TU ENLACE AQUI" target="_blank">FAO</a>
+            <a href="AGREGA TU ENLACE AQUI" target="_blank">Naciones Unidas</a>
+           
             </div>`**
 
 **` /*Inicio de Tercer Div*/
@@ -72,12 +72,11 @@
             <h5>Recetas de Maiz</h5>
             <a href={`${this.props.config.baseUrl}blog`}>Blog</a>
             <a href="https://github.com/">GitHub</a>
-            /*AGREGAR MAS ENLACES SI LO DESEAS*/   
+              
           </div>`**
 
 7. Puedes agregar un banner al footer, debajo de los `<DIV>` que ya tienes colocado. Para eso, deberas de colocar una imagen. Tu archivo final debe de parecerse a esta manera.
 
-![Final Footer](https://github.com/dochavez/devcircle2020/blob/main/Final_Footer.jpg)
 
 
 
