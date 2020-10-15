@@ -46,7 +46,7 @@
 5. Siempre en el mismo archivo, debajo de la etiqueta **`content`**, agrega cualquier contenido que sirva como descripcion. Este contenido se ubicara a la par de la imagen que agregues. Recuerda que esas imagenes deben de estar dentro de la carpeta que ubicada en **website/static/img**
 6. Ubicate dentro del archivo que se llama **footer.js**. Remueve el primer **`<div>`** y agrega el siguiente código 
 
-**`<div>
+**<div>
             <h5>Enlaces de Interes</h5>
             <a href="AGREGA AQUI TU ENLACE" target="_blank">
               Programa Mundial de Alimentos de las Naciones Unidas (WFP)
@@ -58,22 +58,22 @@
                Fondo Internacional de Desarrollo Agrícola (FIDA)
             </a>
                  
-          </div>`**
+          </div>**
   
-**`<div>
+**<div>
             <h5>Informes de Alimentos</h5>
             <a href="AGREGA TU ENLACE AQUI" target="_blank">FAO</a>
             <a href="AGREGA TU ENLACE AQUI" target="_blank">Naciones Unidas</a>
            
-            </div>`**
+            </div>**
 
-**` /*Inicio de Tercer Div*/
+** /*Inicio de Tercer Div*/
           <div>
             <h5>Recetas de Maiz</h5>
             <a href={`${this.props.config.baseUrl}blog`}>Blog</a>
             <a href="https://github.com/">GitHub</a>
               
-          </div>`**
+          </div>**
 
 7. Puedes agregar un banner al footer, debajo de los `<DIV>` que ya tienes colocado. Para eso, deberas de colocar una imagen. Tu archivo final debe de parecerse a esta manera.
 
