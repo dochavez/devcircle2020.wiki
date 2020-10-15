@@ -40,41 +40,12 @@
 
 ![siteConfig](https://github.com/dochavez/devcircle2020/blob/main/sideConfig.jpg)
 
-2. En el mismo archivo, ubicate en la seccion **`copyright: `Copyright © ${new Date().getFullYear()} PONER EL NOMBRE DEL DESARROLLADOR`**, para que aparezca en la parte del **footer**de tu pagina web.
+2. En el mismo archivo, ubicate en la seccion **`copyright: `Copyright © ${new Date().getFullYear()} PONER EL NOMBRE DEL DESARROLLADOR`**, para que aparezca en la parte del **footer** de tu pagina web.
 3. En el archivo **index.js** identifica la seccion **`const LearnHow = () => (`**, luego ubica la etiqueta **`image: `${baseUrl}img/PONER TU NOMBRE DE LA IMAGEN AQUI`**. Por ejemplo, sería **`image: `${baseUrl}img/variedad_maiz.jpg`**
 4. Repite el paso anterior para el caso para la sección **`const Features = () => (`**, **`const Description = () => (`**.
 5. Siempre en el mismo archivo, debajo de la etiqueta **`content`**, agrega cualquier contenido que sirva como descripcion. Este contenido se ubicara a la par de la imagen que agregues. Recuerda que esas imagenes deben de estar dentro de la carpeta que ubicada en **website/static/img**
-6. Ubicate dentro del archivo que se llama **footer.js**. Remueve el primer **`<div>`** y agrega el siguiente código 
-
-**<div>
-            <h5>Enlaces de Interes</h5>
-            <a href="AGREGA AQUI TU ENLACE" target="_blank">
-              Programa Mundial de Alimentos de las Naciones Unidas (WFP)
-            </a>
-            <a href="AGREGA AQUI TU ENLACE" target="_blank">
-                Programa Mundial de Alimentos (PMA)
-            </a>
-            <a href="AGREGA AQUI TU ENLACE"_blank">
-               Fondo Internacional de Desarrollo Agrícola (FIDA)
-            </a>
-                 
-          </div>**
-  
-**<div>
-            <h5>Informes de Alimentos</h5>
-            <a href="AGREGA TU ENLACE AQUI" target="_blank">FAO</a>
-            <a href="AGREGA TU ENLACE AQUI" target="_blank">Naciones Unidas</a>
-           
-            </div>**
-
-** /*Inicio de Tercer Div*/
-          <div>
-            <h5>Recetas de Maiz</h5>
-            <a href={`${this.props.config.baseUrl}blog`}>Blog</a>
-            <a href="https://github.com/">GitHub</a>
-              
-          </div>**
-
+6. Ubicate dentro del archivo que se llama **footer.js**. 
+7. **RECUERDA**: **`<h5></h5>`** se usa para los titulos y subtitulos, **`<a href="">`** sirve para agregar la direccion web donde nos redirige nuestro enlace, **`target=_blank`** se usa para que la informacion de nuestro enlace se abra en una nueva pestaña
 7. Puedes agregar un banner al footer, debajo de los `<DIV>` que ya tienes colocado. Para eso, deberas de colocar una imagen. Tu archivo final debe de parecerse a esta manera.
 
 ![Final Footer](https://github.com/dochavez/devcircle2020/blob/main/Final_Footer.jpg)
