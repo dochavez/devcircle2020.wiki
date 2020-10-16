@@ -65,6 +65,16 @@
 
 ![Final Footer](https://github.com/dochavez/devcircle2020/blob/main/Final_Footer.jpg)
 
+***
+*  ## Pasando de localhost a github para publicar tu sitio en internet.
+1. En la terminal de Github ejecuta el comando **`yarn build`**. Este comando creara una carpeta que lleva por nombre **build**. Basicamente es la que contiene todo tu sitio web.
+2. Una vez ejecutado el comando, verifica que tienes el directorio creado dento de **website**.
+
+![de local host a github](https://github.com/dochavez/devcircle2020/blob/main/publicacion.jpg)
+
+3.Finalmente, deberas ejecutar la siguiente instruccion en la misma terminal: **GIT_USER=USERNAME CURRENT_BRANCH=master USE_SSH=true npm run publish-gh-pages** en caso que vayas acceder usando **SSH** o puede usar **GIT_USER=USERNAME CURRENT_BRANCH=master npm run publish-gh-pages** si quieres usar el protocolo **HTTPS**.
+4. Toma en cuenta que la palabra **USERNAME** debera de ser reemplazada por el usuario que usas para ingresar a tu cuenta de **github**.
+
 
 
 
