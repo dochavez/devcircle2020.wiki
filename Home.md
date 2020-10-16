@@ -1,4 +1,4 @@
-# Tutorial paso a paso sobre como crear un sitio web dinámico utilizando Docusaurus version 1.14.6 
+# Tutorial paso a paso sobre como crear un sitio web dinámico utilizando Docusaurus versión 1.14.6 
 ![Docusaurus_logo](https://docusaurus.io/img/docusaurus_keytar.svg)
 
 *  ## _Preparar el entorno de trabajo._
@@ -60,8 +60,12 @@
 4. Repite el paso anterior para el caso para la sección **`const Features = () => (`**, **`const Description = () => (`**.
 5. Siempre en el mismo archivo, debajo de la etiqueta **`content`**, agrega cualquier contenido que sirva como descripcion. Este contenido se ubicara a la par de la imagen que agregues. Recuerda que esas imagenes deben de estar dentro de la carpeta que ubicada en **website/static/img**
 6. Ubicate dentro del archivo que se llama **footer.js**. 
-7. **RECUERDA**: **`<h5></h5>`** se usa para los titulos y subtitulos, **`<a href="">`** sirve para agregar la direccion web donde nos redirige nuestro enlace, **`target=_blank`** se usa para que la informacion de nuestro enlace se abra en una nueva pestaña
-7. Puedes agregar un banner al footer, debajo de los `<DIV>` que ya tienes colocado. Para eso, deberas de colocar una imagen. Tu archivo final debe de parecerse a esta manera.
+7. Vamos agregar un poco de contenido para alimentar nuestro sitio web con información. Para eso pondremos un poco de información relacionada al Maíz y el Trigo. Para eso, deberas agregar el siguiente código tal como aparece en la imagen. El código fuente va debajo de **`conts FeatureCallout`**
+
+![Contenido](https://github.com/dochavez/devcircle2020/blob/main/Contenido.jpg)
+
+8. **RECUERDA**: **`<h5></h5>`** se usa para los titulos y subtitulos, **`<a href="">`** sirve para agregar la direccion web donde nos redirige nuestro enlace, **`target=_blank`** se usa para que la informacion de nuestro enlace se abra en una nueva pestaña
+9. Puedes agregar un banner al footer, debajo de los `<DIV>` que ya tienes colocado. Para eso, deberas de colocar una imagen. Tu archivo final debe de parecerse a esta manera.
 
 ![Final Footer](https://github.com/dochavez/devcircle2020/blob/main/Final_Footer.jpg)
 
