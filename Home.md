@@ -45,7 +45,7 @@
 5. El archivo **main.css** que se encuentra en la ruta **website/node_modules/docusaurus/lib/static/css** es el principal archivo que contiene las hojas de estilo para nuestro sitio web. 
 6. En la carpeta **img** que se encuentra en la ruta **website/static/img** es donde se almacenan todas nuestras imagenes que vamos a utilizar para nuestro sitio web.
 
-**NOTA:**Para obtener más informacion sobre esta sección, puedes ingresar al sitio oficial de docusaurus que lo encontraras en el siguiente enlace: https://docusaurus.io/docs/en/site-preparation
+**NOTA:** Para obtener más informacion sobre esta sección, puedes ingresar al sitio oficial de docusaurus que lo encontraras en el siguiente enlace: https://docusaurus.io/docs/en/site-preparation
 
 ***
 
